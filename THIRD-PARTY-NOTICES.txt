@@ -1,0 +1,14 @@
+Eazy Relay release packages can include mihomo as a separate executable
+"mihomo.exe" in the same directory as "Eazy Relay.exe".
+
+mihomo (MetaCubeX/mihomo, formerly Clash.Meta)
+Copyright (C) MetaCubeX
+License: GNU General Public License v3.0 (GPL-3.0)
+Source: https://github.com/MetaCubeX/mihomo
+
+Eazy Relay launches mihomo as an independent process; the mihomo source
+code is available from the upstream project. If you redistribute a package
+that includes mihomo, keep this notice and comply with the GPL-3.0.
+
+Eazy Relay's own source is licensed under GPL-3.0 (see LICENSE) and only
+communicates with mihomo's local HTTP proxy controller.

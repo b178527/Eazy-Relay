@@ -1,0 +1,28 @@
+name: Windows build
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Build with build.cmd
+        shell: cmd
+        run: build.cmd
+
+      - name: Upload Eazy Relay.exe
+        uses: actions/upload-artifact@v4
+        with:
+          name: Eazy-Relay-win-x64
+          path: Eazy Relay.exe
+          if-no-files-found: error

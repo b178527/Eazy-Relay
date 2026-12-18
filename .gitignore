@@ -1,0 +1,28 @@
+# Local runtime state and secrets (never commit)
+config.json
+relay.log
+*.log
+*.tmp
+subscription.yaml
+node-core.yaml
+node-core/
+archive/
+
+# Build outputs and downloaded binaries (attach to GitHub Releases instead)
+Eazy Relay.exe
+*.exe
+*.zip
+*.7z
+*.rar
+bin/
+obj/
+dist/
+out/
+
+# Editors / OS
+.vs/
+.idea/
+*.user
+*.suo
+Thumbs.db
+desktop.ini
